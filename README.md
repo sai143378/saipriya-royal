@@ -1,0 +1,2 @@
+# saipriya-royal
+sql assignment 
